@@ -66,7 +66,7 @@ Concerned with how close relationships support psych needs. Ideally, relationshi
 
 
 
-## General Thoughts:
+## Refelections:
 * It seems that while there are many potential dimensions to behavior, we only talk about a behavior having one dimension. I'm not sure that this actually makes sense. 
-
+* It seems that these theories address the complexity of motivation without addressing the multi-dimensional nature of behaviors. The extent to which the behavior is complete, the frequency of the behavior, how much the behavior aligns with the expectations of the self or others all seem to be ignored. Perhaps this is not true in general of the research on SDT and is just an artifact of this paper. 
 
