@@ -11,7 +11,7 @@ Text
 * 
 *
 
-## Thooery Used
+## Theory Used
 
 ## Notable Background Research 
 
