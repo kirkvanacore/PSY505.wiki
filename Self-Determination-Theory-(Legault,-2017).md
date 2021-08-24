@@ -4,24 +4,22 @@
 ### Citation:
 Legault, L. (2017). Self-Determination theory. Encyclopedia of Personality and Individual Differences, 1–9. https://doi.org/10.1007/978-3-319-28099-8_1162-1 
 
-
 # Self-Determination Theory
 
+## Summary:
 * deals with how humans interact with their social environments
-* Personality Development
+* How motivation leads to personality Development
 * Concerned with intrinsic and extrinsic motivation 
-
-## Basic Pyc needs:
-> * Autonomy: perceived self determination
+* Basic Pyc needs:
+> * Autonomy: perceived self-determination
 > * Competence: feeling capable
 > * Relatedness: connectedness
-
-## Life Domains in which SDT is relevant
+* Life Domains in which SDT is relevant
 > * work
 > * relationships
 > * education
 > * religion 
-> * steretyping and prejudice
+> * stereotyping and prejudice
 
 ## Six Mini Theories
 
@@ -55,7 +53,7 @@ _Is there any causal research that supports this? If so, how was it operationali
 Concerned with how psychological needs are "essential for health and wellbeing." Needs of autonomy, competence, and relatedness are innate and universal. The extent to which ones' psych needs are met is positively associated with **eudaimonic** well-being (experiences of meaning, self-realization... etc.). 
 Environments influences autonomy, competence, and relatedness. Autonomy-supportive environments foster independent decision-making through choice and nurture intrinsic motivations. Environments that foster competence allow for "optimal challenge." Relatedness is dependent upon nurturing reciprocal relationships.
 
-### Goal Content Thoery
+### Goal Content Theory
 **Intrinsic values/aspirations** come from the need to satisfy autonomy, competence, and relatedness needs. Extrinsic aspirations come from the attempt to satisfy psych needs with substitutes and do not provide direct nourishment of psych needs.
 
 ### Relationship Motivation Theory
@@ -68,10 +66,7 @@ Concerned with how close relationships support psych needs. Ideally, relationshi
 
 
 
-### General Thoughts:
+## General Thoughts:
 * It seems that while there are many potential dimensions to behavior, we only talk about a behavior having one dimension. I'm not sure that this actually makes sense. 
 
 
-
-
-## Notable Background Research 
