@@ -26,6 +26,11 @@ Legault, L. (2017). Self-Determination theory. Encyclopedia of Personality and I
 ### Cognitive Evaluation Theory
 Intrinsic motivation - the desire to engage in behavior that comes from ones' own enjoyment and interests as opposed to external rewards - can be fostered or diminished by both internal states and external experiences. Internal stats can include becoming absorbed to the point that the self-perceptions are dependent upon the behavior and drive the behavior over more than the desire for the behavior itself. One major component of CET is whether the person perceives external input as informational (helpful to the development of competence) vs. controlling (undermining autonomy) can influence how that feedback impacts intrinsic motivation. 
 
+Intrinsic motivation can be affected by:
+* Rewards/punishments
+* Interpersonal Context
+* Internal Proclivities
+
 ### Organismic Integration Theory
 This theory deals with how humans "internalize behaviors" through extrinsic motivation. For successful internalization, multiple types of extrinsic motivations must be at play. These extrinsic factors fall along a spectrum ranging from the most external to the most internal:
 1. External Regulation - compliance reward based
@@ -54,7 +59,8 @@ Concerned with how psychological needs are "essential for health and wellbeing."
 Environments influences autonomy, competence, and relatedness. Autonomy-supportive environments foster independent decision-making through choice and nurture intrinsic motivations. Environments that foster competence allow for "optimal challenge." Relatedness is dependent upon nurturing reciprocal relationships.
 
 ### Goal Content Theory
-**Intrinsic values/aspirations** come from the need to satisfy autonomy, competence, and relatedness needs. Extrinsic aspirations come from the attempt to satisfy psych needs with substitutes and do not provide direct nourishment of psych needs.
+**Intrinsic values/aspirations** come from the need to satisfy autonomy, competence, and relatedness needs. 
+**Extrinsic aspirations** come from the attempt to satisfy psych needs with substitutes and do not provide direct nourishment of psych needs.
 
 ### Relationship Motivation Theory
 Concerned with how close relationships support psych needs. Ideally, relationships provide reciprocal support of autonomy, competence, and relatedness. 
@@ -63,7 +69,6 @@ Concerned with how close relationships support psych needs. Ideally, relationshi
 > _I wonder what this means for mentoring programs where people are matched._
 3. There needs to be a mutual desire for the relationship to benefit from both giving and receiving support.
 "optimal close relationships require more than warmth and attachment."
-
 
 
 ## Refelections:
