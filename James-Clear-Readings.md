@@ -27,7 +27,7 @@ _These statements contradict one another._
 2. Build rituals - rituals help to create automaticity into the process of getting started
 3. Make Motivation a Habit:
 > Step 1: Pre-routine that is easy (ex getting coffee)
-> Step 2: Routine that moves towards the task (ex setting up screens with reading an notes)
+> Step 2: Routine that moves towards the task (ex setting up screens with reading and notes)
 > Step 3: Repeat the routine
 
 ## Staying Motivated
@@ -42,5 +42,6 @@ In sum, learn to enjoy the struggle it will help you be motivated.
 
 
 # Reflection
-Overall Clear has some interesting thoughts, but I personally don't get much out of blog posts like these because they don't provide me with the ability to desecern the difference between empty potificationa and well founded theories or substainaited research principles. The lack of presented empercail evidence in works like these generally makes me shrug them off. 
-Lack of evidence aside, I find that the ritual ideas really precient for my life. I often fall into busy schduelas that are not always productive - meetings and obligations that desttract me from work, thought, and enjoyment that I should be getting out of my experiences. Alternatively, if I think of my daily/weely plan as a ritual or literagy meant to help me get the most out of my day/week, I find that I make better decisions about how to spend my time and enjoy the the time much more. 
+Overall Clear has some interesting thoughts, but I personally don't get much out of blog posts like these because they don't provide me with the ability to discern the difference between empty pontification and well-founded theories or substantiated research principles. The lack of presented empirical evidence in works like these generally makes me shrug them off. 
+
+Lack of evidence aside, I find that the ritual ideas really prescient for my life. I often fall into busy schedules that are not always productive - meetings and obligations that distract me from work, thought, and enjoyment that I should be getting out of my experiences. Alternatively, if I think of my daily/weekly plan as a ritual or literacy meant to help me get the most out of my day/week, I find that I make better decisions about how to spend my time and enjoy the time much more. 
