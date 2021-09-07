@@ -2,7 +2,7 @@
 ## results of a 1-year classroom intervention
 
 ## Introduction 
-### SDT in Educational Context##
+### SDT in Educational Context
 * Self-determined motivation tends to decline in secondary school
 * The authors suggest that this decline is driven by insufficient fulfillment of basic needs: autonomy, competence, and relatedness
 * Approaches on fostering learning motivation:
