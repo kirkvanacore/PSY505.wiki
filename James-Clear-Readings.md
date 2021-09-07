@@ -24,7 +24,9 @@ _I agree with this to some extent, but it may be an overgeneralization
 2. Build rituals - rituals help to create automaticity into the process of getting started
 3. Make Motivation a Habit:
 > Step 1: Pre-routine that is easy (ex getting coffee)
+
 > Step 2: Routine that moves towards the task (ex setting up screens with reading and notes)
+
 > Step 3: Repeat the routine
 
 ## Staying Motivated
