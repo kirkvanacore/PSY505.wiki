@@ -16,11 +16,8 @@ _This definition would mean that we never do hard things or choose the harder be
 Motivation can begin after starting a new behavior.
 > "Once a task has begun, it is easier to continue moving it forward."
 
-_I agree with this, but then he later says:_
-
->"You don't need much motivation once you've started a behavior. Nearly all of the friction in a task is at the beginning."
-
-_These statements contradict one another._
+_I agree with this to some extent, but it may be an overgeneralization
+. But do you have to restart that every time you start the activity again? I find that when a restart running after a break, my third run is always the hardes_
 
 ## How to Get Motivated
 1. Schedule your motivation - remove decision making of when to do the task from the process of doing the task
@@ -34,7 +31,7 @@ _These statements contradict one another._
 * Make sure that task is within Zone of PD (not what Clear uses, but for learning this works).
 * Fading Motivation
 > * don't order yourself around, think about your options
-> * everything is temporary (_I'm not sure how this is helpful for academic work. mayber for workouts._)
+> * everything is temporary (_I'm not sure how this is helpful for academic work. maybe for workouts._)
 > * thnk about how you will feel afterward
 
 # The Fight is the Reward
