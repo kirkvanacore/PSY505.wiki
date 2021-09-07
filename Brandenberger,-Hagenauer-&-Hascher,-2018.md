@@ -64,7 +64,7 @@ No sig changes for the control group on any dependent variables (_Note that this
 ### Intervention _Effects_
 > ...significant interaction effects on intrinsic and identified motivation were due to an increase in mean scores for students in the combined student/teacher intervention group, whereas students in the student-only group exhibited a decrease in both target variables and students in the control group showed a decrease in intrinsic motivation and maintained identified motivation at a constant level. 
 
-*Student/teacher invention group saw a sig greater increase in intrinsic and modified motivation compacted with the decrease experienced by the student only group
+* Student/teacher invention group saw a sig greater increase in intrinsic and modified motivation compacted with the decrease experienced by the student only group
 * No sig differences in self-concept
 
 ## Reflection 
