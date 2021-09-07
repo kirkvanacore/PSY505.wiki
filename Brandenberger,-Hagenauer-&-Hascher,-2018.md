@@ -17,7 +17,7 @@
 
 ## Current Study 
 
-### Condistions:
+### Conditions:
 * Student/teacher intervention
 * Student only intervention
 * Control
