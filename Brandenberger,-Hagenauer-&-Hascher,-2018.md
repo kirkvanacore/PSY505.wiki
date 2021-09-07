@@ -1,5 +1,4 @@
-# Promoting students’ self-determined motivation in maths: 
-## results of a 1-year classroom intervention
+# Promoting students’ self-determined motivation in maths: results of a 1-year classroom intervention
 
 ## Introduction 
 ### SDT in Educational Context
