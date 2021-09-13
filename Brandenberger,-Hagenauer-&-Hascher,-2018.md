@@ -82,3 +82,6 @@ I also would have wanted to seem more molding that connects the components of th
 > Student Training --> Student Outcomes
 
 Also, account for class level variation in modeling! The researchers modeled the assignment as if they were student-level variables even though these are class-level variables.
+
+
+_Do you think that if you could have had random assignments, you would have had the same effect? Do you think that the mismatch you found between the teacher/student and student only effects was in part a product of the teacher's prior willingness to consider changing their teaching habits using SDT. Would the teacher interventions have an effect on those who opted out._
