@@ -40,7 +40,7 @@ Compare two passages of identical content and different complexity passages.
 
 Replicate expt 1 but simplified texts
 
-## Porcudes
+## Procedure
 * used dissertation extracts instead of grad application essays
 
 ## Findings 
