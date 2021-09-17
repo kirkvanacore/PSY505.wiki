@@ -52,13 +52,13 @@ Simplicity wins
 Compared differences in font to effect fluence without changing the content/writing.
 Found that the more difficult fonts were associated with lower fluency and lower perceived intelligence even though the subjects attributed the font choice to the experimenters
 
-> If, as Experiments 1–4 suggest, fluency is the driving factor behind these effects, then one ought to be able to reverse the direction of the effect by making people aware that the source of the low fluency is irrelevant to judgement.
+> If, as Experiments 1–4 suggest, fluency is the driving factor behind these effects, then one ought to be able to reverse the direction of the effect by making people aware that the source of the low fluency is irrelevant to judgment.
 
 # Experiment 5 
 
 Replication of experiment 4 but using low toner vs. normal toner when printing the texts (instead of using the font differences) produced the opposite effect because the participants associated with the experimenters and not the author (_although the same was true for the font differences._)
 
-> "As predicted by the fluency account, when an obvious source for the lack of fluency is present, people discount that lack of fluency when making their judgement. They do so to such an extent that they end up biasing their judgement in the opposite direction!"
+> "As predicted by the fluency account, when an obvious source for the lack of fluency is present, people discount that lack of fluency when making their judgment. They do so to such an extent that they end up biasing their judgment in the opposite direction!"
 
 # Reflections
 
