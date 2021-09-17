@@ -18,7 +18,7 @@
 * Exposed original and new text to Standford students and asked them to rate the 
 * asked students to rate the difficulty of the text and whether to accept the student
 
-# Findings
+## Findings
 > "Complex texts were less likely than clear texts to lead to acceptance decisions in a simulated admissions review... this trend was found regardless of the quality of the original essay. Complexity neither disguised the shortcomings of poor essays nor enhanced the appeal of high-quality essays."
 
 _I wonder how much of this has to do with how the complexity was added to the texts._ They note this is a limitation.
