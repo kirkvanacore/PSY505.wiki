@@ -81,10 +81,44 @@ survey fo 3 actions
 
 ## Findings
 
-
 ### Group differences
+Higher levels of self-regulation and metacognition were reported for favorite courses
+* more likely to reframe situations in a positive light
+* more likely to adjust study locations and planning
+* higher focueds
+* more vatity in learning strategies
 
-### 
+Age-related differences:
+* high school students -> higher reports of reappraisal and engagement 
+* College students higher environmental regulation and planning _could this just because they have the space to do these things_
+
+## Structural Equation Models
+
+> ...the findings from the path analyses suggest that there are slight differences in the way that aspects of regulation relate to learning strategies and achievement across contexts and age groups.
+
+* reprisal was positively related to learning strategies for high school students 
+* suppression was negatively related to learning strategies for high school students and in favorite course in college students
+* reappraisal was positively correlated with deep processing for high school students
+* Ability to adjust one study envi was related to deep processing only for college student in fav courses
+* planning was constantly associated with learning strategies
+
+**Learning Strategies and Achievement**
+few direct effects 
+* fav course engagement was positively associated with achievement
+> high school students in their least favorite course who employed an organizational self-regulated learning strategy received lower achievement, suggesting that organization detracts from rather than facilitates achievement in disliked learning situations
+
+###Indirect paths
+
+***favorite classes both groups***
+> focus --> engagement --> achivement
+
+**least fav, high school students**
+> metacog --> organization --> [negative] achievement 
+
+> planning & metagognition [positively] --> organisational strategies --> Lower Performance
+
+(too much focus on organization leads to lower performance in the least fav classes)
+
 
 ## Reflection
 
