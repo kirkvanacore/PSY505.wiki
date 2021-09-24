@@ -99,7 +99,7 @@ Age-related differences:
 * reprisal was positively related to learning strategies for high school students 
 * suppression was negatively related to learning strategies for high school students and in favorite course in college students
 * reappraisal was positively correlated with deep processing for high school students
-* Ability to adjust one study envi was related to deep processing only for college student in fav courses
+* Ability to adjust one study envi was related to deep processing only for college students in fav courses
 * planning was constantly associated with learning strategies
 
 **Learning Strategies and Achievement**
@@ -107,7 +107,7 @@ few direct effects
 * fav course engagement was positively associated with achievement
 > high school students in their least favorite course who employed an organizational self-regulated learning strategy received lower achievement, suggesting that organization detracts from rather than facilitates achievement in disliked learning situations
 
-###Indirect paths
+### Indirect paths
 
 ***favorite classes both groups***
 > focus --> engagement --> achivement
