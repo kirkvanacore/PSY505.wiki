@@ -19,7 +19,7 @@ b) hypothesize negative effects of high external attention demands (for children
 c) provide examples connecting this hypothesis to dev/edu research
 d) advocate for educational practices that balance internal and external reflection
 
-# Nural systems of Attention
+# Neural systems of Attention
 
 ## "task-positive" or "looking out" system
 * Associated with active engagement
