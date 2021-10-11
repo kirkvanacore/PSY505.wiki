@@ -2,7 +2,7 @@
 >broadly define emotion regulation as the process of modulating an emotional experience in accordance with conscious or nonconscious goals (Etkin,  Büchel,  & Gross,  2015).
 
 ## Implicit Emotional Regulations
-* don not require conscious effort
+* do not require conscious effort
 * reflexive in nature
 
 Developmental trajectories:
@@ -64,8 +64,12 @@ Development:
 
 > Specifically, we propose that vmPFCamygdala connectivity undergirds implicit regulation in adulthood whereas interactions between the amygdala, vlPFC, dlPFC, and dmPFC facilitate explicit regulation.
 
-Implicit emotional regulation (In my own words)
-* vmPFC is activated to reduce the amygdala response to the stimulus
-* in children the vmPFC and amygdala activation is 
+## Implicit emotional regulation 
+* (In my own words) vmPFC is activated to reduce the amygdala response to the stimulus
+* in children the vmPFC and amygdala activation is positively correlated, but this association becomes negative throughout development
 -> _can this be viewed as the child's mind is fueling the emotional reaction_
 -> _Why would this have to do with myelination of the axons?_
+
+## Explicit emotional regulation 
+
+
